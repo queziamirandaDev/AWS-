@@ -1,3 +1,18 @@
 # AWS-
 Curso Senai Para Certificação AWS
-https://docs.aws.amazon.com/pt_br/lambda/latest/dg/welcome.html
+https://docs.aws.amazon.com/
+
+IAAS => VM,REDE,SO,ARMAZENAMENTO 
+
+PAAS => SITES, BD, LAMBDA 
+
+SAAS => APLICATIVOS PRONTOS
+
+* MODELOS DDE IMPLANTAÇÃO
+NUVEM => PROVEDOR DE SERVIÇO
+NUVEM LOCAL, PRIVADA => NÃO PROVE NUVEM , TEM SUA PROPRIA
+NUVEM HIBRIDA => MESCLA A NUVEM PROPRIA COM A NUVEM PROVEDORA
+
+
+
+
